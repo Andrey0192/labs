@@ -1,0 +1,23 @@
+63d0ce854000-63d0ce855000 r--p 00000000 08:02 6164868                    /home/andrey/Рабочий стол/Op/Problem 4/lab4
+63d0ce855000-63d0ce856000 r-xp 00001000 08:02 6164868                    /home/andrey/Рабочий стол/Op/Problem 4/lab4
+63d0ce856000-63d0ce857000 r--p 00002000 08:02 6164868                    /home/andrey/Рабочий стол/Op/Problem 4/lab4
+63d0ce857000-63d0ce858000 r--p 00002000 08:02 6164868                    /home/andrey/Рабочий стол/Op/Problem 4/lab4
+63d0ce858000-63d0ce859000 rw-p 00003000 08:02 6164868                    /home/andrey/Рабочий стол/Op/Problem 4/lab4
+63d0e8669000-63d0e868a000 rw-p 00000000 00:00 0                          [heap]
+74179e600000-74179e628000 r--p 00000000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+74179e628000-74179e7b0000 r-xp 00028000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+74179e7b0000-74179e7ff000 r--p 001b0000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+74179e7ff000-74179e803000 r--p 001fe000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+74179e803000-74179e805000 rw-p 00202000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+74179e805000-74179e812000 rw-p 00000000 00:00 0 
+74179e9c2000-74179e9c5000 rw-p 00000000 00:00 0 
+74179e9d7000-74179e9d9000 rw-p 00000000 00:00 0 
+74179e9d9000-74179e9dd000 r--p 00000000 00:00 0                          [vvar]
+74179e9dd000-74179e9df000 r-xp 00000000 00:00 0                          [vdso]
+74179e9df000-74179e9e0000 r--p 00000000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+74179e9e0000-74179ea0b000 r-xp 00001000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+74179ea0b000-74179ea15000 r--p 0002c000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+74179ea15000-74179ea17000 r--p 00036000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+74179ea17000-74179ea19000 rw-p 00038000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffda5cc8000-7ffda5ce9000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

@@ -1,0 +1,12 @@
+andrey@ubuntu:~/Рабочий стол/OPP/Problem5$ ./lab5 
+global_var address: 0x5b394cfab010 value: 10
+local_var address: 0x7ffd295ef630 value: 20
+process pid: 19051
+parent process pid: 19051
+parent global_var address: 0x5b394cfab010 value: 10
+parent local_var address: 0x7ffd295ef630 value: 20
+child process pid: 19052, parent pid: 19051
+child global_var address: 0x5b394cfab010 value: 10
+child local_var address: 0x7ffd295ef630 value: 20
+child modified global_var value: 30
+child modified local_var value: 40

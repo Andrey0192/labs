@@ -1,0 +1,54 @@
+
+карту виртуальной памяти 
+диапозон адресов		 права		Смещение	major:minor устройства 	 inode файла   --->файл  
+
+6186754b8000-6186754b9000 r--p 00000000 08:02 6160477                    /home/andrey/Рабочий стол/Op/Problem 4/lab4
+6186754b9000-6186754ba000 r-xp 00001000 08:02 6160477                    /home/andrey/Рабочий стол/Op/Problem 4/lab4 // исполняемый код
+6186754ba000-6186754bb000 r--p 00002000 08:02 6160477                    /home/andrey/Рабочий стол/Op/Problem 4/lab4 //rodata
+6186754bb000-6186754bc000 r--p 00002000 08:02 6160477                    /home/andrey/Рабочий стол/Op/Problem 4/lab4
+6186754bc000-6186754bd000 rw-p 00003000 08:02 6160477                    /home/andrey/Рабочий стол/Op/Problem 4/lab4 < - тут они тоже могли выделиться если бы надо было умнстить например массив
+61867e8d4000-61867e8f5000 rw-p 00000000 00:00 0                          [heap]
+72ee54c00000-72ee54c28000 r--p 00000000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+72ee54c28000-72ee54db0000 r-xp 00028000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+72ee54db0000-72ee54dff000 r--p 001b0000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+72ee54dff000-72ee54e03000 r--p 001fe000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+72ee54e03000-72ee54e05000 rw-p 00202000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+72ee54e05000-72ee54e12000 rw-p 00000000 00:00 0 													^ это страницы которые выделелись к этим сегментам
+72ee54fc6000-72ee54fc9000 rw-p 00000000 00:00 0 													|
+72ee54fdb000-72ee54fdd000 rw-p 00000000 00:00 0 
+72ee54fdd000-72ee54fe1000 r--p 00000000 00:00 0                          [vvar]
+72ee54fe1000-72ee54fe3000 r-xp 00000000 00:00 0                          [vdso]
+72ee54fe3000-72ee54fe4000 r--p 00000000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+72ee54fe4000-72ee5500f000 r-xp 00001000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+72ee5500f000-72ee55019000 r--p 0002c000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+72ee55019000-72ee5501b000 r--p 00036000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+72ee5501b000-72ee5501d000 rw-p 00038000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffe338e5000-7ffe33906000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]
+
+
+
+
+61faa3ac4000-61faa3ac5000 r--p 00000000 08:02 6164868                    /home/andrey/Рабочий стол/Op/Problem 4/lab4
+61faa3ac5000-61faa3ac6000 r-xp 00001000 08:02 6164868                    /home/andrey/Рабочий стол/Op/Problem 4/lab4
+61faa3ac6000-61faa3ac7000 r--p 00002000 08:02 6164868                    /home/andrey/Рабочий стол/Op/Problem 4/lab4
+61faa3ac7000-61faa3ac8000 r--p 00002000 08:02 6164868                    /home/andrey/Рабочий стол/Op/Problem 4/lab4
+61faa3ac8000-61faa3ac9000 rw-p 00003000 08:02 6164868                    /home/andrey/Рабочий стол/Op/Problem 4/lab4
+61fae0eb3000-61fae0ed4000 rw-p 00000000 00:00 0                          [heap]
+7d00f2800000-7d00f2828000 r--p 00000000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7d00f2828000-7d00f29b0000 r-xp 00028000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7d00f29b0000-7d00f29ff000 r--p 001b0000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7d00f29ff000-7d00f2a03000 r--p 001fe000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7d00f2a03000-7d00f2a05000 rw-p 00202000 08:02 4992208                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7d00f2a05000-7d00f2a12000 rw-p 00000000 00:00 0 
+7d00f2ac4000-7d00f2ac7000 rw-p 00000000 00:00 0 
+7d00f2ad9000-7d00f2adb000 rw-p 00000000 00:00 0 
+7d00f2adb000-7d00f2adf000 r--p 00000000 00:00 0                          [vvar]
+7d00f2adf000-7d00f2ae1000 r-xp 00000000 00:00 0                          [vdso]
+7d00f2ae1000-7d00f2ae2000 r--p 00000000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7d00f2ae2000-7d00f2b0d000 r-xp 00001000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7d00f2b0d000-7d00f2b17000 r--p 0002c000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7d00f2b17000-7d00f2b19000 r--p 00036000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7d00f2b19000-7d00f2b1b000 rw-p 00038000 08:02 4992028                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffd0a341000-7ffd0a362000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

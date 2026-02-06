@@ -1,0 +1,15 @@
+andrey@ubuntu:~/Рабочий стол/Op/Problem 4$ ./lab4 
+Process PID: 15505
+Address of local_var:          0x7ffe33903430 (stack)
+Address of static_var:         0x6186754bc014 (.data segment)
+Address of const_var:          0x7ffe33903434 	(stack)
+Address of global_initialized:  0x6186754bc010 (.data)
+Address of global_uninitialized:0x6186754bc01c (.bss)
+Address of global_const:        0x6186754ba008 (.rodata)
+GLOBAL_MACRO_CONST has no address at runtime.
+Dangling pointer returned:      (nil) (invalid!)
+Buffer content after malloc:   hello world
+Buffer content after free:     ��g (undefined)
+New buffer2 content:          hello world
+MY_VAR before setenv:          (null)
+MY_VAR after setenv:           new_value
